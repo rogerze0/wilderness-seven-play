@@ -1,0 +1,492 @@
+{
+  "version": "1.0.16",
+  "daySeconds": 900,
+  "recipes": {
+    "axe": {
+      "twigs": 1,
+      "flint": 1
+    },
+    "pickaxe": {
+      "twigs": 2,
+      "flint": 2
+    },
+    "torch": {
+      "cutgrass": 2,
+      "twigs": 2
+    },
+    "campfire": {
+      "cutgrass": 3,
+      "log": 2
+    },
+    "researchlab": {
+      "log": 4,
+      "rocks": 4,
+      "goldnugget": 1
+    },
+    "rope": {
+      "cutgrass": 3
+    },
+    "spear": {
+      "twigs": 2,
+      "rope": 1,
+      "flint": 1
+    },
+    "firepit": {
+      "log": 2,
+      "rocks": 12
+    },
+    "researchlab2": {
+      "boards": 4,
+      "cutstone": 2,
+      "transistor": 2
+    },
+    "boards": {
+      "log": 4
+    },
+    "cutstone": {
+      "rocks": 3
+    },
+    "transistor": {
+      "goldnugget": 2,
+      "cutstone": 1
+    },
+    "armorwood": {
+      "log": 8,
+      "rope": 2
+    },
+    "winterhat": {
+      "beefalowool": 4,
+      "silk": 4
+    },
+    "treasurechest": {
+      "boards": 3
+    },
+    "lantern": {
+      "twigs": 3,
+      "rope": 2,
+      "lightbulb": 2
+    }
+  },
+  "names": {
+    "pinecone": "松果",
+    "grass": "草丛",
+    "sapling": "树苗",
+    "tree": "常青树",
+    "berry": "浆果丛",
+    "stone": "矿石",
+    "flint": "燧石",
+    "carrot": "胡萝卜",
+    "fire": "篝火",
+    "lab": "科学机器",
+    "hound": "猎犬",
+    "rabbit": "兔子",
+    "twigs": "树枝",
+    "cutgrass": "干草",
+    "log": "木头",
+    "rocks": "石头",
+    "berries": "浆果",
+    "berries_cooked": "烤浆果",
+    "carrot_cooked": "烤胡萝卜",
+    "axe": "斧头",
+    "pickaxe": "鹤嘴锄",
+    "torch": "火把",
+    "campfire": "篝火",
+    "researchlab": "科学机器",
+    "goldnugget": "金块",
+    "rope": "绳索",
+    "spear": "长矛",
+    "meat": "肉",
+    "cookedmeat": "烤肉",
+    "spider": "蜘蛛",
+    "beefalo": "皮弗娄牛",
+    "pigman": "猪人",
+    "smallmeat": "小肉",
+    "cookedsmallmeat": "烤小肉",
+    "monstermeat": "怪物肉",
+    "cookedmonstermeat": "烤怪物肉",
+    "silk": "蜘蛛丝",
+    "spidergland": "蜘蛛腺体",
+    "pigskin": "猪皮",
+    "beefalowool": "牛毛",
+    "horn": "牛角",
+    "houndstooth": "犬牙",
+    "abigail_flower": "阿比盖尔之花",
+    "meatballs": "肉丸",
+    "ratatouille": "蔬菜杂烩",
+    "portablecookpot_item": "便携烹饪锅",
+    "potato": "土豆",
+    "garlic": "大蒜",
+    "livinglog": "活木",
+    "batwing": "蝙蝠翅膀",
+    "lightbulb": "荧光果",
+    "leif": "树精守卫",
+    "bat": "洞穴蝙蝠",
+    "squid": "鱿鱼",
+    "pocketwatch_heal": "不老表",
+    "pocketwatch_parts": "时间碎片",
+    "wortox_soul": "灵魂",
+    "rocky": "石虾",
+    "cave_entrance": "洞口",
+    "cave_stairs": "返回地表",
+    "powder_monkey": "火药猴",
+    "monkeyqueen": "月亮码头女王",
+    "cursed_monkey_token": "诅咒饰品",
+    "cave_banana": "洞穴香蕉",
+    "firepit": "石头火坑",
+    "coldfirepit": "冷火坑",
+    "researchlab2": "炼金引擎",
+    "boards": "木板",
+    "cutstone": "石砖",
+    "transistor": "电子元件",
+    "armorwood": "木甲",
+    "winterhat": "冬帽",
+    "strawhat": "草帽",
+    "umbrella": "雨伞",
+    "nitre": "硝石",
+    "touchstone": "试金石",
+    "treasurechest": "木箱",
+    "garden": "育苗床",
+    "lantern": "提灯",
+    "glowbulb": "荧光果丛",
+    "echo_altar": "回声祭坛",
+    "echo_relic": "回声遗物",
+    "ember_core": "烬心",
+    "ember_guardian": "烬心守卫"
+  },
+  "categories": [
+    {
+      "id": "TOOLS",
+      "title": "工具",
+      "icon": "filter_tool",
+      "items": [
+        "axe",
+        "pickaxe"
+      ]
+    },
+    {
+      "id": "LIGHT",
+      "title": "光源",
+      "icon": "filter_fire",
+      "items": [
+        "torch",
+        "campfire",
+        "firepit",
+        "lantern"
+      ]
+    },
+    {
+      "id": "PROTOTYPERS",
+      "title": "制作站",
+      "icon": "filter_science",
+      "items": [
+        "researchlab",
+        "researchlab2"
+      ]
+    },
+    {
+      "id": "REFINE",
+      "title": "精炼材料",
+      "icon": "filter_refine",
+      "items": [
+        "rope",
+        "boards",
+        "cutstone",
+        "transistor"
+      ]
+    },
+    {
+      "id": "WEAPONS",
+      "title": "武器",
+      "icon": "filter_weapon",
+      "items": [
+        "spear",
+        "armorwood"
+      ]
+    },
+    {
+      "id": "COOKING",
+      "title": "烹饪",
+      "icon": "filter_cooking",
+      "items": [
+        "campfire"
+      ]
+    },
+    {
+      "id": "STRUCTURES",
+      "title": "建筑",
+      "icon": "filter_structure",
+      "items": [
+        "researchlab",
+        "treasurechest"
+      ]
+    },
+    {
+      "id": "WINTER",
+      "title": "季节装备",
+      "icon": "filter_winter",
+      "items": [
+        "winterhat"
+      ]
+    }
+  ],
+  "characters": {
+    "wilson": {
+      "name": "红帽旅人",
+      "health": 150,
+      "hunger": 150,
+      "sanity": 200,
+      "attack": 1
+    }
+  },
+  "seasonDays": [
+    20,
+    15,
+    20,
+    15
+  ],
+  "recipeTech": {
+    "rope": 1,
+    "spear": 1,
+    "boards": 1,
+    "cutstone": 1,
+    "transistor": 1,
+    "researchlab2": 1,
+    "armorwood": 1,
+    "winterhat": 2,
+    "treasurechest": 1,
+    "lantern": 2
+  },
+  "removed": [
+    "abigail_flower",
+    "batwing",
+    "coldfirepit",
+    "cursed_monkey_token",
+    "garden",
+    "garlic",
+    "horn",
+    "livinglog",
+    "meatballs",
+    "nitre",
+    "pigskin",
+    "pocketwatch_heal",
+    "pocketwatch_parts",
+    "portablecookpot_item",
+    "potato",
+    "ratatouille",
+    "spidergland",
+    "strawhat",
+    "umbrella",
+    "wortox_soul"
+  ],
+  "boss": {
+    "day": 6,
+    "offering": 3,
+    "hp": 900,
+    "phase2": 0.6,
+    "phase3": 0.3,
+    "slam": {
+      "first_delay": 5,
+      "trigger_radius": 245,
+      "warn": 1.15,
+      "radius": 112,
+      "damage": 26,
+      "interval": [
+        8,
+        5
+      ],
+      "counter_window": 2.0,
+      "counter_multiplier": 1.5
+    },
+    "summon": {
+      "count": 2,
+      "distance": 108
+    },
+    "pulse": {
+      "interval": 12,
+      "warn": 1.5,
+      "radius": 260,
+      "duration": 6,
+      "fuel_multiplier": 0.5
+    },
+    "leash": 420,
+    "surface_timeout": 30,
+    "altar_light": {
+      "radius": 140,
+      "strength": 0.18
+    },
+    "fall_duration": 2,
+    "follow_distance": 70,
+    "move_speed": 53.46
+  },
+  "days": [
+    {
+      "day": 0,
+      "goal": "备好斧头与火把，燃起第一夜篝火",
+      "hint": "天黑前备好火把，并在营地生起篝火",
+      "checks": [
+        {
+          "label": "学会斧头",
+          "type": "learned",
+          "key": "axe",
+          "n": 1
+        },
+        {
+          "label": "学会火把",
+          "type": "learned",
+          "key": "torch",
+          "n": 1
+        },
+        {
+          "label": "建成篝火",
+          "type": "built",
+          "key": "campfire",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "goal": "前往矿区寻得金块，搭起科学机器",
+      "hint": "用鹤嘴锄开采矿石获取金块，解锁进阶配方",
+      "checks": [
+        {
+          "label": "持有金块",
+          "type": "has",
+          "key": "goldnugget",
+          "n": 1
+        },
+        {
+          "label": "建成科学机器",
+          "type": "built",
+          "key": "researchlab",
+          "n": 1
+        },
+        {
+          "label": "学会长矛",
+          "type": "learned",
+          "key": "spear",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "goal": "备好木甲与石火坑，守住第三夜",
+      "hint": "入夜后警惕荒野犬吠，提前备好长矛与护甲",
+      "checks": [
+        {
+          "label": "学会木甲",
+          "type": "learned",
+          "key": "armorwood",
+          "n": 1
+        },
+        {
+          "label": "建成石头火坑",
+          "type": "built",
+          "key": "firepit",
+          "n": 1
+        },
+        {
+          "label": "熬过第 3 夜",
+          "type": "survived",
+          "key": "3",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "goal": "造出炼金引擎，直面林中异动",
+      "hint": "提炼电子元件搭起炼金引擎，砍树时留意林中守卫",
+      "checks": [
+        {
+          "label": "学会电子元件",
+          "type": "learned",
+          "key": "transistor",
+          "n": 1
+        },
+        {
+          "label": "建成炼金引擎",
+          "type": "built",
+          "key": "researchlab2",
+          "n": 1
+        },
+        {
+          "label": "击败树精守卫",
+          "type": "killed",
+          "key": "leif",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "goal": "探入地下洞穴，采齐荧光果并制出提灯",
+      "hint": "带足火光下洞穴，多留三颗荧光果供祭坛之用",
+      "checks": [
+        {
+          "label": "进入洞穴",
+          "type": "visited",
+          "key": "cave",
+          "n": 1
+        },
+        {
+          "label": "持有荧光果 ×3",
+          "type": "has",
+          "key": "lightbulb",
+          "n": 3
+        },
+        {
+          "label": "学会提灯",
+          "type": "learned",
+          "key": "lantern",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "goal": "初雪降临，织好冬帽熬过寒夜",
+      "hint": "备齐牛毛与蛛丝织出冬帽，寒夜里别离开火堆太远",
+      "checks": [
+        {
+          "label": "学会冬帽",
+          "type": "learned",
+          "key": "winterhat",
+          "n": 1
+        },
+        {
+          "label": "熬过第 6 夜",
+          "type": "survived",
+          "key": "6",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "goal": "整备武器与熟食，入夜点亮回声祭坛",
+      "hint": "带齐长矛、木甲与熟食，入夜后携三颗荧光果唤醒烬心守卫",
+      "checks": [
+        {
+          "label": "持有长矛",
+          "type": "has",
+          "key": "spear",
+          "n": 1
+        },
+        {
+          "label": "点亮回声祭坛",
+          "type": "built",
+          "key": "echo_altar",
+          "n": 1
+        },
+        {
+          "label": "击败烬心守卫",
+          "type": "killed",
+          "key": "ember_guardian",
+          "n": 1
+        }
+      ]
+    }
+  ]
+}

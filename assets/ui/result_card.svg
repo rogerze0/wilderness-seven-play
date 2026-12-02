@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="108" viewBox="0 0 180 108">
+<defs><linearGradient id="paper" x2="0" y2="100%">
+ <stop stop-color="#45362e"/><stop offset=".48" stop-color="#342a28"/>
+ <stop offset="1" stop-color="#241d23"/>
+</linearGradient><pattern id="fibres" width="29" height="23" patternUnits="userSpaceOnUse">
+ <path d="m4 6 2 -.4m14 9 2 .5m-9 5 1 -.3m16 -18 1 .4" fill="none" stroke="#785331" stroke-opacity=".17" stroke-width=".75" stroke-linecap="round"/>
+ <path d="m8 15 3 -.8m12 -9 1 -.5" fill="none" stroke="#fff4d8" stroke-opacity=".30" stroke-width=".9" stroke-linecap="round"/>
+</pattern></defs><path d="M16 2H164L178 16V92
+ L164 106H16L2 92V16Z" fill="url(#paper)" stroke="#30241e" stroke-width="2.4" stroke-linejoin="round"/><path d="M16 2H164L178 16V92
+ L164 106H16L2 92V16Z M16 5H164L175 16V92
+ L164 103H16L5 92V16Z" fill="url(#fibres)" fill-rule="evenodd"/><path d="M16 5H164L175 16V92
+ L164 103H16L5 92V16Z" fill="none" stroke="#735840" stroke-width="1.4"/><path d="M19 6H161M19 102H161" fill="none" stroke="#ccab77" stroke-width="1.25" opacity=".8"/>
+</svg>

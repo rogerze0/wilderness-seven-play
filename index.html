@@ -1,0 +1,50 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#1e231a"><title>荒野七日 · 七日余烬手记</title><link rel="icon" href="favicon.ico"><link rel="manifest" href="manifest.json"><link rel="stylesheet" href="css/game.css?v=1.1.0-rc1"></head><body>
+<main id="frame"><canvas id="game" tabindex="0" aria-label="荒野地图"></canvas>
+<div id="screenCue" aria-hidden="true"></div>
+<section id="cover">
+<div class="cover-copy"><div class="eyebrow"><i></i>七日余烬手记</div><h1>荒野七日</h1><p>七日求生。第七夜，熄灭烬心。</p><button id="start" class="gold">进入荒野 <b>→</b></button><button id="fresh" class="under" hidden>另开新局</button><label id="progress" aria-live="polite"></label></div></section>
+<section id="openingCard" hidden role="dialog" aria-modal="true" aria-label="开场">
+ <div class="openingLines"><p>入冬前的荒野，只剩七天。</p><p>第七夜，回声祭坛下的烬心守卫会醒来。</p><p>活下去，带上火光去见它。</p></div>
+ <button id="skipOpening" type="button">跳过</button>
+</section>
+<section id="hud" hidden>
+<button id="qiqiBtn" aria-label="打开琪琪指令" hidden>琪琪</button>
+<div id="qiqiAlert" role="status" aria-live="polite"></div>
+<header><div class="time"><div class="clock"><i id="hand"></i></div><div><strong id="day">第 1 天</strong><small id="phase">秋 · 白昼</small><small id="climate" hidden></small></div></div><div class="meters"><span title="生命"><img src="assets/images/health-art.png?v=1.0.26"><b id="hp">150</b></span><span title="饥饿"><img src="assets/survival-icons/hunger.svg"><b id="food">150</b></span><span title="精神"><img src="assets/survival-icons/sanity.svg"><b id="mind">200</b></span></div><button id="mapBtn" aria-label="探索地图">地图</button><button id="pause" aria-label="暂停">Ⅱ</button></header>
+<div id="taskHud" hidden>
+ <button id="taskToggle" type="button" aria-expanded="false" aria-controls="taskDetail"><span id="taskGoal"></span><span id="taskDots" aria-hidden="true"></span></button>
+ <div id="taskDetail" hidden><p id="taskHint"></p><ul id="taskChecks"></ul></div>
+</div>
+<div id="dayCard" hidden role="status"><strong id="dayCardTitle"></strong><p id="dayCardGoal"></p><small id="dayCardSnow" hidden>初雪落下了，注意保暖。</small></div>
+<aside id="tutorialCard" hidden aria-live="polite"><small id="tutorialCount"></small><p id="tutorialText"></p></aside>
+<div id="bossHud" hidden><div class="bossHeading"><strong>烬心守卫</strong><span id="bossPhase"></span><span id="bossHp"></span></div><div class="bossTrack"><progress id="bossHealth" aria-label="烬心守卫生命"></progress><div class="bossLabels" aria-hidden="true"><span id="bossMark2" class="bossMark"></span><span id="bossMark3" class="bossMark"></span></div></div></div>
+<div id="deathBackdrop" hidden></div>
+<section id="deathPanel" hidden aria-labelledby="deathTitle">
+ <h2 id="deathTitle">红帽旅人倒下了</h2><p id="deathPanelCause"></p>
+ <div class="contextTools deathActions"><button id="reviveBtn" disabled>去试金石复活</button><button id="dawnRestore">回到第 1 天黎明</button><button id="bossRetry" hidden>重新挑战烬心守卫</button></div>
+</section>
+<div id="actionPill" hidden aria-hidden="true"></div><div id="hint" role="status"></div><div id="gestureStick" hidden><i></i></div><div class="dockWrap"><div id="dragTargets" hidden><button data-zone="equip">装备</button><button data-zone="drop">丢到地上</button></div><div class="contextTools"><button id="cancelPlace" hidden>取消放置</button></div><nav id="dock" aria-label="制作与背包"><button id="craftBtn"><img src="assets/survival-icons/axe.svg" alt="">制作</button><div id="slots" role="group" aria-label="十格背包"></div></nav></div></section>
+<section id="veil" hidden><article id="sheet"><header><h2 id="heading"></h2><button id="close" aria-label="关闭">×</button></header><div id="sheetStatus" role="status"></div><div id="contents"></div></article></section>
+<section id="confirmModal" hidden role="dialog" aria-modal="true" aria-labelledby="confirmTitle">
+ <article class="confirmCard">
+  <h3 id="confirmTitle">确认操作</h3>
+  <p id="confirmBody"></p>
+  <div class="confirmActions"><button id="confirmCancel" type="button">再想想</button><button id="confirmOk" type="button" class="confirmPrimary">确认</button></div>
+ </article>
+</section>
+<div id="network" hidden role="status"></div>
+<section id="victoryScreen" hidden role="dialog" aria-modal="true" aria-labelledby="victoryTitle">
+ <article class="victoryCard">
+  <h2 id="victoryTitle">烬心熄灭了</h2>
+  <dl id="victoryStats">
+   <div><dt>总用时</dt><dd data-stat="total_time"></dd></div>
+   <div><dt>存活天数</dt><dd data-stat="days_survived"></dd></div>
+   <div><dt>死亡次数</dt><dd data-stat="death_count"></dd></div>
+   <div><dt>制作次数</dt><dd data-stat="craft_count"></dd></div>
+   <div><dt>Boss 战用时</dt><dd data-stat="boss_time"></dd></div>
+  </dl>
+  <div class="victoryActions"><button id="continueExplore" type="button">继续探索</button><button id="victoryNew" type="button">新开一局</button></div>
+ </article>
+</section>
+</main>
+<script type="module" src="js/index.js?v=1.1.0-rc1"></script></body></html>
